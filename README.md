@@ -34,6 +34,7 @@ I build **recommender systems**: sequential recommenders, retrieval models, and 
 <!-- CONTRIBUTIONS:START -->
 | status | repository | pull request | date |
 |---|---|---|---|
+| 🟡 open | [sb-ai-lab/RePlay](https://github.com/sb-ai-lab/RePlay) | [Feature/jagged sasrec encoder](https://github.com/sb-ai-lab/RePlay/pull/107) | 2026-12-28 |
 | ✅ merged | [recommenders-team/recommenders](https://github.com/recommenders-team/recommenders) | [Add Yershat Kuanysh to AUTHORS.md](https://github.com/recommenders-team/recommenders/pull/2511) | 2026-12-22 |
 | ✅ merged | [recommenders-team/recommenders](https://github.com/recommenders-team/recommenders) | [Add Two-Tower (dual-encoder) retrieval model](https://github.com/recommenders-team/recommenders/pull/2484) | 2026-12-21 |
 <!-- CONTRIBUTIONS:END -->
